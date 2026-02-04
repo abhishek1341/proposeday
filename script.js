@@ -196,6 +196,13 @@ async function loadCustomerConfig() {
     try {
         const res = await fetch(url, { cache: 'no-store' });
         if (!res.ok) return;
+
+        const contentType = res.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+            console.warn('[CustomerConfig] Expected JSON but got', contentType, 'from', url);
+            return;
+        }
+
         const cfg = await res.json();
         applyCustomerConfig(cfg);
     } catch (_) {
