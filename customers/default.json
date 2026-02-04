@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Will You Be Mine?",
+  "copy": {
+    "landingTitle": "Will you be mine?",
+    "landingSubtitle": "Life is an incredible journey, and I want to spend every moment of it with you.",
+    "happyTitle": "Happy Propose Day!",
+    "happySubtitle": "Every second with you is a celebration. You are the spark that makes my world so much brighter!",
+    "giftsTitle": "Something for You",
+    "memoriesTitle": "Memories",
+    "heartTitle": "My Heart to Yours",
+    "heartLine1": "My Dearest,",
+    "heartLine2": "Thank you for being my person. I want to hold your hand through every season of life. You are my home.",
+    "heartLine3": "Forever yours. <span class=\"accent\">❤</span>",
+    "storyTitle": "Just for You"
+  },
+  "media": {
+    "landingGifs": [
+      "/assets/cute-bear.gif",
+      "/assets/bubu-dudu-sseeyall.gif",
+      "/assets/bubu-sad.gif",
+      "/assets/milk-and-mocha-laughing.gif"
+    ],
+    "happyGif": "/assets/cute-hugs.gif",
+    "memoriesVideo": "/assets/photos/jainam_video.mp4",
+    "storyVideo": "/assets/photos/our_stories_demo.mp4"
+  }
+}

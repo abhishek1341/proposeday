@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be Mine?</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;600&display=block" rel="stylesheet">
+</head>
+<body>
+    <main class="app">
+        <div class="falling-hearts" id="fallingHearts" aria-hidden="true"></div>
+        <div class="frame">
+            <div class="progress-rail" aria-hidden="true">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <section class="screen screen-active" data-screen="landing" aria-label="Landing">
+                <div class="media">
+                    <div class="tenor-wrap active" data-landing-gif="0">
+                        <img class="landing-gif" src="/assets/cute-bear.gif" alt="Cute bear">
+                    </div>
+
+                    <div class="tenor-wrap" data-landing-gif="1">
+                        <img class="landing-gif" src="/assets/bubu-dudu-sseeyall.gif" alt="Bubu Dudu">
+                    </div>
+
+                    <div class="tenor-wrap" data-landing-gif="2">
+                        <img class="landing-gif" src="/assets/bubu-sad.gif" alt="Bubu sad">
+                    </div>
+
+                    <div class="tenor-wrap" data-landing-gif="3">
+                        <img class="landing-gif" src="/assets/milk-and-mocha-laughing.gif" alt="Milk and Mocha laughing">
+                    </div>
+                </div>
+
+                <h1 class="title" data-copy="landingTitle">Will you be mine?</h1>
+                <p class="subtitle" data-copy="landingSubtitle">Life is an incredible journey, and I want to spend every moment of it with you.</p>
+
+                <div class="actions actions-two">
+                    <button class="btn btn-yes" id="yesBtn" type="button">YES</button>
+                    <button class="btn btn-no" id="noBtn" type="button">NO</button>
+                </div>
+            </section>
+
+            <section class="screen" data-screen="happy" aria-label="Happy Propose Day">
+                <div class="tenor-wrap">
+                    <img class="happy-gif" src="/assets/cute-hugs.gif" alt="Cute hug">
+                </div>
+
+                <h1 class="title gold" data-copy="happyTitle">Happy Propose Day!</h1>
+                <p class="subtitle" data-copy="happySubtitle">Every second with you is a celebration. You are the spark that makes my world so much brighter!</p>
+
+                <div class="actions">
+                    <button class="btn btn-primary" id="seeGiftsBtn" type="button">SEE MY GIFTS →</button>
+                </div>
+            </section>
+
+            <section class="screen" data-screen="gifts" aria-label="Gifts">
+                <h1 class="title" data-copy="giftsTitle">Something for You</h1>
+                <div class="cards">
+                    <button class="card" id="openGallery" type="button">
+                        <div class="card-icon">📸</div>
+                        <div class="card-title">Our Gallery</div>
+                        <div class="card-sub">A cinematic memory</div>
+                    </button>
+                    <button class="card" id="openHeart" type="button">
+                        <div class="card-icon">💌</div>
+                        <div class="card-title">My Heart</div>
+                        <div class="card-sub">A letter for you</div>
+                    </button>
+                    <button class="card" id="openStory" type="button">
+                        <div class="card-icon">🎞️</div>
+                        <div class="card-title">Our Story</div>
+                        <div class="card-sub">Watch this surprise</div>
+                    </button>
+                </div>
+
+                <div class="actions">
+                    <button class="btn btn-outline" data-back type="button">← BACK</button>
+                </div>
+            </section>
+
+            <section class="screen" data-screen="gallery" aria-label="Gallery">
+                <h1 class="title" data-copy="memoriesTitle">Memories</h1>
+                <div class="polaroids">
+                    <figure class="polaroid">
+                        <video class="memories-video" autoplay loop muted playsinline preload="auto">
+                            <source src="/assets/photos/jainam_video.mp4" type="video/mp4">
+                        </video>
+                    </figure>
+                </div>
+                <div class="actions">
+                    <button class="btn btn-outline" data-back type="button">← BACK</button>
+                </div>
+            </section>
+
+            <section class="screen" data-screen="heart" aria-label="My Heart">
+                <h1 class="title" data-copy="heartTitle">My Heart to Yours</h1>
+                <div class="letter">
+                    <p class="letter-line" data-copy="heartLine1">My Dearest,</p>
+                    <br>
+                    <p class="letter-line" data-copy="heartLine2">Thank you for being my person. I want to hold your hand through every season of life. You are my home.</p>
+                    <br>
+                    <p class="letter-line" data-copy="heartLine3">Forever yours. <span class="accent">❤</span></p>
+                </div>
+                <div class="actions">
+                    <button class="btn btn-outline" data-back type="button">← BACK</button>
+                </div>
+            </section>
+
+            <section class="screen" data-screen="story" aria-label="Our Story">
+                <h1 class="title" data-copy="storyTitle">Just for You</h1>
+                <div class="video-box">
+                    <video class="story-video" autoplay loop muted playsinline>
+                        <source src="/assets/photos/our_stories_demo.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="actions">
+                    <button class="btn btn-outline" data-back type="button">← BACK</button>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>
